@@ -1,0 +1,19 @@
+
+REAL-WORLD SALES DATA ANALYSIS
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+
+Highest Selling Category: Technology
+Most Profitable Region: West
+
+Tools Used:
+Python, Pandas, NumPy, Matplotlib
+
+Tasks Completed:
+1. Dataset exploration
+2. Data cleaning
+3. Data manipulation
+4. Grouping and aggregation
+5. Data visualization
+6. Sales and profit analysis
